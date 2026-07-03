@@ -253,3 +253,35 @@ div[data-baseweb="select"] > div:hover {
 [data-testid="stVerticalBlockBorderWrapper"] {
     background-color: #FFFFFF !important;
 }
+
+/* ===== Grilla de KPIs y Responsividad ===== */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+@media (max-width: 1024px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .kpi-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    div[data-testid="stColumn"]:has(.sidebar-anchor) {
+        position: relative !important;
+        height: auto !important;
+        top: 0 !important;
+        margin-bottom: 24px !important;
+    }
+    
+    .block-container {
+        padding-right: 16px !important;
+        padding-left: 16px !important;
+    }
+}

@@ -47,7 +47,7 @@ C_ACENTO = "#F97316"   # Naranja Magma (acento principal)
 C_MAGMA_DARK = "#2D1B69" # Morado oscuro Magma
 C_MAGMA_MID = "#B5367A"  # Magenta medio Magma
 GRID = "rgba(226, 232, 240, 0.6)"
-MAP_SCALE = "Sunsetdark"  # Naranja → púrpura (identidad Magma)
+MAP_SCALE = "Sunset"  # Naranja → morado → azul oscuro (identidad Sunset)
 
 # Constantes
 REGIONES = {
@@ -514,7 +514,7 @@ with col_main:
         s_ing = s_pob = s_emp = "<span style='color:#000000; font-weight:600;'>Referencia Nacional</span>"
 
     st.markdown(f"""
-    <div style='display:grid;grid-template-columns:repeat(3, 1fr);gap:24px;margin-bottom:24px;'>
+    <div class='kpi-grid'>
         <div class='kpi-card kpi-ingreso'>
             <div style='display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:8px;'>
                 <div>
