@@ -254,6 +254,13 @@ div[data-baseweb="select"] > div:hover {
     background-color: #FFFFFF !important;
 }
 
+/* ===== Tablas — scroll horizontal en mobile ===== */
+div[data-testid="stDataFrame"], 
+div[data-testid="stTable"] {
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+}
+
 /* ===== Grilla de KPIs y Responsividad ===== */
 .kpi-grid {
     display: grid;
@@ -341,10 +348,11 @@ div[data-baseweb="select"] > div:hover {
         gap: 6px !important;
     }
 
-    /* Badges de zona (Todo/Urbano/Rural) más compactos */
+   /* Badges de zona (Todo/Urbano/Rural) más compactos pero táctiles */
     button[kind="primary"], button[kind="secondary"] {
-        padding: 4px 8px !important;
-        font-size: 11px !important;
+    padding: 8px 14px !important;
+    font-size: 11px !important;
+    min-height: 40px !important;
     }
 
     /* Tarjetas de gráficos: menos padding lateral para ganar ancho útil */
@@ -363,5 +371,12 @@ div[data-baseweb="select"] > div:hover {
     .kpi-card span[style*="font-size:30px"],
     .kpi-card span[style*="font-size: 30px"] {
         font-size: 19px !important;
+    }
+}
+
+/* ===== Reducir animaciones en mobile / accesibilidad ===== */
+@media (prefers-reduced-motion: reduce), (max-width: 480px) {
+    .kpi-card, .narrative-box {
+        animation: none !important;
     }
 }
